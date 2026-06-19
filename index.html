@@ -16,9 +16,14 @@
         .geist {
             font-family: "Geist", sans-serif;
             font-optical-sizing: auto;
-            
+
         }
     </style>
+
+    <!-- font tag -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 
 </head>
 
@@ -38,16 +43,100 @@
                 <p class="text-[#10B981] font-bold text-2xl">0</p>
             </div>
             <div class="bg-white py-2 px-4 min-w-28 lg:min-w-2xs rounded-2xl shadow-sm">
-                <p >Rejected</p>
+                <p>Rejected</p>
                 <p class="text-[#EF4444] font-bold text-2xl">0</p>
             </div>
+        </div>
+        <hr class="border-gray-200 mb-6">
+
+        <div class="flex justify-between items-center mb-6">
+            <h3 class="font-semibold">Available Jobs</h3>
+            <p> <span>8</span> jobs</p>
+        </div>
+
+        <div class="flex gap-2 mb-4">
+            <button id="tab-all" onclick="toggleTab('all')"
+            class="bg-blue-400 text-white font-semibold px-8 py-2.5 rounded-sm">All</button>
+            <button id="tab-interview" onclick="toggleTab('interview')"
+            class="bg-white text-black font-semibold  px-8 py-2.5 rounded-sm">Interview</button>
+            <button id="tab-rejected" onclick="toggleTab('rejected')"
+            class="bg-white font-semibold px-8 py-2.5 rounded-sm">Rejected</button>
+        </div>
+
+        <div id="jobs-container">
+            <section id="all-container" class="flex flex-col gap-4">
+                <div class="card">
+                    <div class="flex justify-between bg-[#FFFFFF] p-6 rounded-xl">
+                        <div>
+                            <p class="text-xl font-bold mb-1">Mobile First Corp</p>
+                            <p class="mb-5 text-gray-500">React Native Developer</p>
+                            <p class="text-[#64748B] mb-5">Remote
+                                •
+                                Full-time
+                                •
+                                $130,000 - $175,000
+                            </p>
+                            <div class="p-2.5 bg-gray-200 font-semibold inline-block mb-2">
+                                Not Applied
+                            </div>
+                            <p class="mb-5">Build cross-platform mobile applications using React Native. Work on
+                                products used by millions of users worldwide.</p>
+                            <div class="flex gap-2">
+                                <button
+                                    class="text-[#10B981] font-semibold border-2 border-[#10B981] px-3 py-2 rounded-sm">Interview</button>
+                                <button
+                                    class="text-[#EF4444] font-semibold border-2 border-[#EF4444] px-3 py-2 rounded-sm">Rejected</button>
+                            </div>
+
+                        </div>
+                        <div>
+                            <button class="border rounded-full py-2 px-2.5"><i class="fa-solid fa-trash"></i></button>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="card">
+                    <div class="flex justify-between bg-[#FFFFFF] p-6 rounded-xl">
+                        <div>
+                            <p class="text-xl font-bold mb-1">WebFlow Agency</p>
+                            <p class="mb-5 text-gray-500">Web Designer & Developer</p>
+                            <p class="text-[#64748B] mb-5">Los Angeles, CA
+                                •
+                                Part-time
+                                •
+                                $80,000 - $120,000
+                            </p>
+                            <div class="p-2.5 bg-gray-200 font-semibold inline-block mb-2">
+                                Not Applied
+                            </div>
+                            <p class="mb-5">Create stunning web experiences for high-profile clients. Must have portfolio and experience with modern web design trends.</p>
+                            <div class="flex gap-2">
+                                <button
+                                    class="text-[#10B981] font-semibold border-2 border-[#10B981] px-3 py-2 rounded-sm">Interview</button>
+                                <button
+                                    class="text-[#EF4444] font-semibold border-2 border-[#EF4444] px-3 py-2 rounded-sm">Rejected</button>
+                            </div>
+
+                        </div>
+                        <div>
+                            <button class="border rounded-full py-2 px-2.5"><i class="fa-solid fa-trash"></i></button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section id="interview-container">Interview container</section>
+            <section id="reject-container"> reject container</section>
+
         </div>
 
 
     </main>
-    <footer>
-
-    </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>
